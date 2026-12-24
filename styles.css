@@ -138,7 +138,7 @@ dt { font-weight: 700; }
 .repl code { font: inherit; }
 .repl b { color: #eef59b; }
 
-.also { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 48px; padding-top: 28px; border-top: 2px solid var(--ink); }
+.also { margin-top: 64px; display: grid; grid-template-columns: .7fr 1fr 1fr 1fr; gap: 12px 40px; padding-top: 28px; border-top: 2px solid var(--ink); }
 .also p { margin: 0; }
 .also p > a { padding: 0; }
 
